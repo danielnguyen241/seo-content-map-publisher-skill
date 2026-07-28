@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO Content Map Publisher"
+  short_description: "Cluster keywords and publish a shareable content map"
+  default_prompt: "Use $seo-content-map-publisher to turn this keyword CSV into a validated content plan, Google Sheet, and public interactive mind map."
